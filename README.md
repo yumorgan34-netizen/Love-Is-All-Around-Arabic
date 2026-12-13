@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.6**](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.7**](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -40,8 +40,8 @@
 | **اللعبة** | Love Is All Around (完蛋！我被美女包围了！) |
 | **المعرّف على Steam** | [2322560](https://store.steampowered.com/app/2322560) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.6 — 2026-12-06 |
-| **حجم التعريب** | 50 م.ب |
+| **الإصدار** | v1.7 — 2026-12-13 |
+| **حجم التعريب** | 51.4 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — ملفات ترجمة فقط |
 
 ## ما الذي يشمله
@@ -97,13 +97,13 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile LoveIsAllAround_Arabic_v1.6.zip SHA256
+certutil -hashfile LoveIsAllAround_Arabic_v1.7.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-5c14da8b1d088a8e7b0c71ee418ec8443eb13e8ca9f704737971dd16e54f3d26
+16defc51f69670b1397e459c3de44a09a59e7fe55479b5937913abff9107d3bc
 ```
 
 وللتحقق من المثبّت بعد فك الضغط:
@@ -160,6 +160,10 @@ certutil -hashfile LoveIsAllAroundArabicPatch.exe SHA256
 
 ## سجل التغييرات
 
+### v1.7 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.6 — 2026-12-06
 
 - صورة الغلاف تملأ الإطار كاملًا من اليمين إلى اليسار، بلا أي فراغ جانبي.
@@ -212,7 +216,7 @@ An Arabic localization for Love Is All Around (سابقًا 完蛋！我被美�
 - **Install:** close the game, run `LoveIsAllAroundArabicPatch.exe`, browse to the game folder (the one containing `WD.exe`) or let it detect it, press install, then pick Arabic in the in-game language menu.
 - **Uninstall:** run the same tool and press uninstall; it restores the original files. Save files are never touched.
 - **If the game stops working:** uninstall the patch first, then verify the game files in Steam. Do not delete the game folder.
-- **Integrity:** `certutil -hashfile LoveIsAllAround_Arabic_v1.6.zip SHA256` should give `5c14da8b1d088a8e7b0c71ee418ec8443eb13e8ca9f704737971dd16e54f3d26`.
+- **Integrity:** `certutil -hashfile LoveIsAllAround_Arabic_v1.7.zip SHA256` should give `16defc51f69670b1397e459c3de44a09a59e7fe55479b5937913abff9107d3bc`.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/Love-Is-All-Around-Arabic/releases).
 This pack contains translation files only — no game assets. The game and its assets belong to their owners.
